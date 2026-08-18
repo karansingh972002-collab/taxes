@@ -1,0 +1,75 @@
+═══════════════════════════════════════════════════════════════
+   ✅ SERVER STARTED SUCCESSFULLY!
+═══════════════════════════════════════════════════════════════
+
+SERVER STATUS: Running ✓
+
+URL: http://localhost:3001
+
+Note: Running on port 3001 (port 3000 was in use)
+
+═══════════════════════════════════════════════════════════════
+   📱 ACCESS YOUR WEBSITE
+═══════════════════════════════════════════════════════════════
+
+Open your browser and visit:
+
+→ http://localhost:3001
+
+Or try these pages directly:
+
+Homepage:
+→ http://localhost:3001
+
+Investment Plans:
+→ http://localhost:3001/dashboard/plans
+
+Recharge (with QR Payment):
+→ http://localhost:3001/dashboard/recharge
+
+Dashboard:
+→ http://localhost:3001/dashboard
+
+═══════════════════════════════════════════════════════════════
+   ⚡ WHAT'S NEW
+═══════════════════════════════════════════════════════════════
+
+✓ Investment plans: ₹200 - ₹5,000 (9 plans)
+✓ QR code payment on recharge page
+✓ No login required (fully public)
+✓ Single view (no VIP/SVIP tabs)
+✓ All features accessible
+
+═══════════════════════════════════════════════════════════════
+   🗄️ DATABASE SETUP
+═══════════════════════════════════════════════════════════════
+
+To see investment plans, you need to setup database:
+
+Quick Setup:
+  npm run db:seed
+
+This will add all 9 plans (₹200 - ₹5,000)
+
+═══════════════════════════════════════════════════════════════
+   🛑 STOP SERVER
+═══════════════════════════════════════════════════════════════
+
+To stop the server:
+  Press Ctrl+C in this terminal
+
+Or just close the terminal window
+
+═══════════════════════════════════════════════════════════════
+   ℹ️ SERVER INFO
+═══════════════════════════════════════════════════════════════
+
+Process: Next.js Development Server
+Version: Next.js 15.0.3
+Port: 3001
+Status: Ready ✓
+Startup Time: 16.3s
+
+═══════════════════════════════════════════════════════════════
+
+Visit: http://localhost:3001
